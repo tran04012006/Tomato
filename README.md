@@ -1,4 +1,4 @@
-# 🍅 Pomato — Pomodoro · To-Do · Study Together
+# 🍅 Todoro — Pomodoro · To-Do · Study Together
 
 Web app MERN + Socket.IO. Giao diện lấy từ prototype Pomato (cà chua đỏ + xanh lá, font Baloo 2 / Nunito).
 
